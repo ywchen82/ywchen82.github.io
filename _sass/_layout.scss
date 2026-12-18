@@ -9,7 +9,8 @@ html {
 }
 
 // Matches chenglu1999.github.io: system sans for text, Georgia for names and headings
-$font-sans: -apple-system, BlinkMacSystemFont, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+$font-sans:
+  -apple-system, BlinkMacSystemFont, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
 $font-serif: Georgia, "Times New Roman", serif;
 
 body {
