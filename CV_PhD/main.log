@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2021) (preloaded format=pdflatex 2021.10.14)  14 JUL 2026 17:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.22 (TeX Live 2021) (preloaded format=pdflatex 2021.10.14)  17 DEC 2026 19:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -303,11 +303,11 @@ LaTeX Font Info:    ... okay on input line 56.
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
 * h-part:(L,W,R)=(72.26999pt, 469.75502pt, 72.26999pt)
-* v-part:(T,H,B)=(61.42993pt, 661.27007pt, 72.26999pt)
+* v-part:(T,H,B)=(61.42993pt, 675.72385pt, 57.81621pt)
 * \paperwidth=614.295pt
 * \paperheight=794.96999pt
 * \textwidth=469.75502pt
-* \textheight=661.27007pt
+* \textheight=675.72385pt
 * \oddsidemargin=0.0pt
 * \evensidemargin=0.0pt
 * \topmargin=-49.84006pt
@@ -374,32 +374,14 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 
 (fancyhdr)                \addtolength{\topmargin}{-0.49998pt}.
 
-[2]
-
-Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-
-(fancyhdr)                \addtolength{\topmargin}{-0.49998pt}.
-
-[3]
-
-Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller to compensate:
-
-(fancyhdr)                \addtolength{\topmargin}{-0.49998pt}.
-
-[4] (CV_PhD/main.aux)
+[2] (CV_PhD/main.aux)
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 9E58418EF463EB9E94B2BB46CFC170E6;1385.
+(rerunfilecheck)             Checksum: 43EF75E0935816D0F439E2366C5BDACA;1390.
  ) 
 Here is how much of TeX's memory you used:
- 10197 strings out of 478994
- 156154 string characters out of 5858183
- 492701 words of memory out of 5000000
+ 10195 strings out of 478994
+ 156142 string characters out of 5858183
+ 493703 words of memory out of 5000000
  27495 multiletter control sequences out of 15000+600000
  420009 words of font info for 85 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -408,10 +390,10 @@ Here is how much of TeX's memory you used:
 exlive/2021/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/local/texlive/
 2021/texmf-dist/fonts/type1/urw/palatino/uplr8a.pfb></usr/local/texlive/2021/te
 xmf-dist/fonts/type1/urw/palatino/uplri8a.pfb>
-Output written on CV_PhD/main.pdf (4 pages, 63941 bytes).
+Output written on CV_PhD/main.pdf (2 pages, 59801 bytes).
 PDF statistics:
- 97 PDF objects out of 1000 (max. 8388607)
- 87 compressed objects within 1 object stream
- 20 named destinations out of 1000 (max. 500000)
+ 84 PDF objects out of 1000 (max. 8388607)
+ 76 compressed objects within 1 object stream
+ 18 named destinations out of 1000 (max. 500000)
  30297 words of extra memory for PDF output out of 35830 (max. 10000000)
 

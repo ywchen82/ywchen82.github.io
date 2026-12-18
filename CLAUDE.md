@@ -47,7 +47,7 @@ Each paper entry follows this pattern:
 </li>
 ```
 
-- **Job Market Paper** section uses `<ul class="paper-list">`.
+- **Publications** section uses `<ul class="paper-list">`.
 - **Working Papers** section uses `<ol class="paper-list">` (numbered). Revision paper goes first, then newer papers first.
 - If no paper link exists, omit the `<a>` entirely.
 
