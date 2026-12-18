@@ -24,8 +24,9 @@ I am a PhD candidate in Quantitative Marketing at Columbia Business School. My r
 
 I received an M.A. in Economics and an LL.B. in Law (with minor in Political Science), both from National Taiwan University. Prior to my PhD, I worked as a data scientist in the industry.
 
-**I am on the 2026–2027 job market.**
+<p class="announcement">I will be joining Nanyang Business School, Nanyang Technological University, as an Assistant Professor of Marketing in July 2027.</p>
 
-**Substantive interests:** Targeting and Personalization, Influencer and Creator Economy
-
-**Methodology:** Machine Learning, Causal Inference, Optimization, Game Theory
+<div class="interests">
+  <p><span class="interests-label">Substantive interests:</span> Targeting and Personalization, Influencer and Creator Economy</p>
+  <p><span class="interests-label">Methodology:</span> Machine Learning, Causal Inference, Optimization, Game Theory</p>
+</div>

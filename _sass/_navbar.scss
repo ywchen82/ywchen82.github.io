@@ -8,7 +8,39 @@
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
-  opacity: 0.95;
+  opacity: 1;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+
+  // Menu items styled like chenglu1999.github.io: small, bold, uppercase, spaced
+  .nav-link {
+    font-size: 0.76rem;
+    font-weight: 700 !important;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .navbar-nav .nav-item .nav-link:not(:hover) {
+    color: #4b4750;
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    color: var(--global-theme-color) !important;
+    position: relative;
+
+    // underline under the current page's tab
+    &::after {
+      content: "";
+      position: absolute;
+      left: 1rem;
+      right: 1rem;
+      bottom: 0.15rem;
+      height: 2px;
+      background: var(--global-theme-color);
+    }
+  }
 }
 
 .navbar .dropdown-menu,

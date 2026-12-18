@@ -5,11 +5,18 @@
 @use "variables" as v;
 
 html {
-  font-size: 17px;
+  font-size: 18px;
 }
+
+// Matches chenglu1999.github.io: system sans for text, Georgia for names and headings
+$font-sans: -apple-system, BlinkMacSystemFont, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+$font-serif: Georgia, "Times New Roman", serif;
 
 body {
   padding-bottom: 70px;
+  line-height: 1.7;
+  font-family: $font-sans;
+  font-weight: 400;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
 
@@ -19,13 +26,13 @@ body {
   h4,
   h5,
   h6 {
-    scroll-margin-top: 66px;
+    scroll-margin-top: 86px;
   }
 }
 
 body.fixed-top-nav {
   // Add some padding for the nav-bar.
-  padding-top: 57px;
+  padding-top: 76px;
 }
 
 body.sticky-bottom-footer {
@@ -44,15 +51,64 @@ body.sticky-bottom-footer {
   }
 }
 
+// Main content: more breathing room under the navbar
+.post {
+  padding-top: 1.5rem;
+}
+
+// About page
+.post-header .desc {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--global-text-color-light);
+  margin-top: 0.4rem;
+}
+
+.post article .clearfix p {
+  margin-bottom: 1.25rem;
+}
+
+.profile.float-right {
+  margin-left: 2rem !important;
+  margin-bottom: 1.5rem;
+}
+
+.announcement {
+  clear: both;
+  border-left: 3px solid var(--global-theme-color);
+  background: #f8f6fa;
+  padding: 0.9rem 1.2rem;
+  margin: 1.8rem 0 !important;
+  font-weight: 500;
+  color: var(--global-theme-color);
+  border-radius: 0 4px 4px 0;
+}
+
+.social {
+  margin-top: 2.5rem;
+}
+
+// Research interests on the about page: serif purple labels, tight line spacing
+.post article .clearfix .interests p {
+  margin-bottom: 0.35rem;
+}
+
+.interests-label {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  color: var(--global-theme-color);
+}
+
 // Page title styling
 .post-header {
-  margin-bottom: 2.5rem;
+  margin-bottom: 2.75rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--global-divider-color);
 }
 
 .post-title {
-  font-size: 2.2rem;
+  font-size: 2.4rem;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -73,3 +129,23 @@ body.sticky-bottom-footer {
 *****************************************************************************/
 
 // TODO: redefine projects layout.
+
+/******************************************************************************
+ * Fonts: serif for name and headings, sans for everything else
+ ******************************************************************************/
+
+h1,
+h2,
+h3,
+h4,
+.post-title,
+.navbar-brand.title,
+.research-page .paper-title,
+.research-page .course-list .course-name {
+  font-family: $font-serif;
+  letter-spacing: -0.01em;
+}
+
+.post-title {
+  font-weight: 600 !important;
+}
